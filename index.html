@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Welcome to Bristol Harbour Cafe. Enjoy freshly brewed coffee, homemade food and a welcoming atmosphere near Bristol Harbour.">
+
+    <title>Home | Bristol Harbour Cafe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+    <!-- COFFEE BACKGROUND -->
+    <div class="coffee-bg coffee1" aria-hidden="true">☕</div>
+    <div class="coffee-bg coffee2" aria-hidden="true">☕</div>
+    <div class="coffee-bg coffee3" aria-hidden="true">☕</div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <h1>☕ Bristol Harbour Cafe</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <span class="small-heading">WELCOME TO OUR CAFE</span>
+
+            <h2>Welcome to Bristol Harbour Cafe ☕</h2>
+
+            <p>
+                Enjoy our delicious coffee and pastries while
+                overlooking the beautiful Bristol Harbour.
+            </p>
+
+            <img
+                src="images/cafeHero.jpg"
+                alt="Welcoming Bristol Harbour Cafe interior"
+                width="600"
+                height="400"
+            >
+
+            <div class="hero-buttons">
+                <a href="menu.html" class="main-btn">Explore Our Menu</a>
+                <a href="contact.html" class="outline-btn">Visit Us</a>
+            </div>
+
+        </section>
+
+        <!-- WHY VISIT US -->
+        <section class="why-section">
+
+            <span class="small-heading">WHAT MAKES US SPECIAL</span>
+
+            <h2>Why Visit Us?</h2>
+
+            <p>A place to enjoy, relax and experience great coffee.</p>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Fresh Coffee</h3>
+                    <p>
+                        Enjoy delicious freshly brewed coffee
+                        prepared every day.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🥐</div>
+                    <h3>Homemade Food</h3>
+                    <p>
+                        Discover our selection of delicious
+                        sandwiches, cakes and pastries.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Friendly Atmosphere</h3>
+                    <p>
+                        Relax in our welcoming cafe
+                        in the heart of Bristol.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="visit-section">
+
+            <h2>Ready for Your Next Coffee?</h2>
+
+            <p>
+                Come and experience fresh coffee,
+                homemade food and a warm Bristol welcome.
+            </p>
+
+            <a href="menu.html" class="main-btn">View Our Menu ☕</a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="coffee-bean bean-1" aria-hidden="true">☕</div>
+        <div class="coffee-bean bean-2" aria-hidden="true">☕</div>
+        <div class="coffee-bean bean-3" aria-hidden="true">☕</div>
+
+        <div class="footer-container">
+
+            <div class="footer-card brand-card">
+                <h2 class="footer-logo">☕ Bristol Harbour Cafe</h2>
+                <div class="logo-line"></div>
+                <p>Fresh Coffee Every Day, Homemade Food, Friendly Atmosphere.</p>
+            </div>
+
+            <div class="footer-card">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h3>Opening Hours</h3>
+                <p>Monday - Saturday</p>
+                <p>9:00 AM - 5:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+
+            <div class="footer-card">
+                <h3>Contact</h3>
+                <p>📍 Bristol City Centre</p>
+                <p>📞 0117 123 4567</p>
+                <p>✉ hello@bristolbrew.co.uk</p>
+            </div>
+
+            <div class="footer-card">
+                <h3>Follow Us</h3>
+
+                <div class="socials">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">X/Twitter</a>
+                </div>
+            </div>
+
+            <div class="footer-card newsletter">
+
+                <h3>Join Our Newsletter</h3>
+
+                <p>Get the latest coffee news and special offers!</p>
+
+                <form class="newsletter-form">
+
+                    <label for="home-email" class="visually-hidden">
+                        Email Address
+                    </label>
+
+                    <input
+                        id="home-email"
+                        type="email"
+                        placeholder="Enter Your Email"
+                        required
+                    >
+
+                    <button type="submit">Subscribe ☕</button>
+
+                    <p class="newsletter-message" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="bottom-line"></div>
+            <p>© 2026 Bristol Harbour Cafe | Made with ❤️ in Bristol</p>
+        </div>
+
+    </footer>
+
+    <script>
+        document.querySelectorAll(".newsletter-form").forEach(function(form) {
+            form.addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                form.querySelector(".newsletter-message").textContent =
+                    "Thanks for your interest! Newsletter registration is coming soon.";
+
+                form.reset();
+            });
+        });
+    </script>
+
+</body>
+</html>
